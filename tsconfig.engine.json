@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "types": [
+      "node"
+    ],
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "outDir": ".engine-test",
+    "rootDir": "src"
+  },
+  "include": [
+    "src/engine/**/*.ts",
+    "src/social/protocol.ts",
+    "src/social/logic.ts",
+    "src/social/types.ts",
+    "src/wallet/types.ts",
+    "src/social/__tests__/*.ts"
+  ]
+}

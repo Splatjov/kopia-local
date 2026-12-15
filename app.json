@@ -1,0 +1,251 @@
+{
+  "expo": {
+    "name": "KOPIA Local",
+    "slug": "kopia-local",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon-campusplus.png",
+    "scheme": ["constructors", "kopia-local"],
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.vladimirlezhnev.kopia.local",
+      "buildNumber": "1",
+      "icon": "./assets/images/icon-campusplus.png",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false
+        },
+        "NSBluetoothAlwaysUsageDescription": "Exchange profile cards with nearby people using Bump."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/images/icon-campusplus.png"
+      },
+      "blockedPermissions": [
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.kopia.kopia.local",
+      "versionCode": 1,
+      "softwareKeyboardLayoutMode": "resize",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/icon-campusplus.png"
+    },
+    "plugins": [
+      "expo-background-task",
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow KOPIA Local to scan campus payment QR codes.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": true,
+          "faceIDPermission": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/images/icon-campusplus.png",
+          "imageWidth": 112
+        }
+      ],
+      "./plugins/with-minimal-permissions.js",
+      "./plugins/with-workmanager-version.js",
+      "./plugins/with-android-release-optimization.js",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo for your local campus card or Social profile.",
+          "cameraPermission": "Allow KOPIA Local to scan campus payment QR codes.",
+          "microphonePermission": false
+        }
+      ],
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "enableSceneSupport": true
+          },
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "buildArchs": [
+              "arm64-v8a"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-widgets",
+        {
+          "widgets": [
+            {
+              "name": "BalanceWidget",
+              "displayName": "Printer balance",
+              "description": "Your printer balance at a glance.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium",
+                  "systemLarge"
+                ]
+              }
+            },
+            {
+              "name": "LectureWidget",
+              "displayName": "Next lecture",
+              "description": "Time and location of your next class.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium",
+                  "systemLarge"
+                ]
+              }
+            },
+            {
+              "name": "TransportWidget",
+              "displayName": "Leaving campus",
+              "description": "Live bus and RS1 departures.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium",
+                  "systemLarge"
+                ]
+              }
+            },
+            {
+              "name": "FoodWidget",
+              "displayName": "Campus menu",
+              "description": "What's on the menu right now.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium"
+                ]
+              }
+            },
+            {
+              "name": "HomeworkWidget",
+              "displayName": "Homework due",
+              "description": "Your next assignment deadline.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium",
+                  "systemLarge"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Allow KOPIA Local to add your class schedule to your calendar.",
+          "writeOnlyCalendarPermission": "Allow KOPIA Local to add your class schedule to your calendar.",
+          "remindersPermission": false,
+          "writeOnlyAccess": true
+        }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "BalanceWidget",
+              "label": "Printer balance",
+              "description": "Your printer balance at a glance.",
+              "minWidth": "140dp",
+              "minHeight": "120dp",
+              "maxResizeWidth": "300dp",
+              "maxResizeHeight": "300dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "LectureWidget",
+              "label": "Next lecture",
+              "description": "Time and location of your next class.",
+              "minWidth": "180dp",
+              "minHeight": "120dp",
+              "maxResizeWidth": "380dp",
+              "maxResizeHeight": "300dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "TransportWidget",
+              "label": "Leaving campus",
+              "description": "Live bus and RS1 departures.",
+              "minWidth": "250dp",
+              "minHeight": "120dp",
+              "maxResizeWidth": "380dp",
+              "maxResizeHeight": "300dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "FoodWidget",
+              "label": "Campus menu",
+              "description": "What's on the menu right now.",
+              "minWidth": "250dp",
+              "minHeight": "120dp",
+              "maxResizeWidth": "380dp",
+              "maxResizeHeight": "260dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "HomeworkWidget",
+              "label": "Homework due",
+              "description": "Your next assignment deadline.",
+              "minWidth": "140dp",
+              "minHeight": "120dp",
+              "maxResizeWidth": "300dp",
+              "maxResizeHeight": "300dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "KOPIA Local feels the bump when you tap phones to swap profiles."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

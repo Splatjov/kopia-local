@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["KopiaNearbyModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.kopianearby.KopiaNearbyModule"]
+  }
+}

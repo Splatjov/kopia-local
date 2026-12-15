@@ -1,0 +1,10 @@
+{
+  "name": "kopia-nearby",
+  "version": "1.0.0",
+  "description": "Phone-to-phone Bluetooth LE exchange for KOPIA Local",
+  "license": "AGPL-3.0-only",
+  "author": "KOPIA Local",
+  "homepage": "https://github.com",
+  "main": "index.ts",
+  "private": true
+}
